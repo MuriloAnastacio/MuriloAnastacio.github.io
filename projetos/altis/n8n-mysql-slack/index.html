@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Integração de n8n, MySQL e Slack | Murilo Anastácio</title>
+<meta name="description" content="Fluxo que liga o banco de dados a avisos automáticos no Slack."><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Libre+Caslon+Text&display=swap"><link rel="stylesheet" href="../../../assets/site.css"></head><body>
+<nav><div class="in"><a href="../../../index.html">Murilo Anastácio</a><a href="../../../index.html">Todos os projetos</a></div></nav>
+<header class="band f hero"><div class="in"><div><p class="org">Altis</p><h1>Integração de n8n, MySQL e Slack</h1><p>Fluxo que liga o banco de dados a avisos automáticos no Slack.</p></div><div class="key"><b>MySQL → Slack</b>em um fluxo automatizado no n8n</div></div></header>
+<section class="band two"><div class="in"><div><h2>O problema de negócio</h2><p>As informações ficavam no banco de dados e precisavam chegar ao time de forma automática.</p></div><div><h2>O desafio técnico</h2><p>Conectar banco de dados, automação e canal de comunicação em um único fluxo.</p></div></div></section>
+<section class="band arch"><div class="in s"><h2>Arquitetura da solução</h2><ol><li><b>MySQL</b>Fonte dos dados</li><li><b>n8n</b>Orquestração do fluxo</li><li><b>API do Slack</b>Conexão com o bot</li><li><b>Time</b>Avisos automáticos</li></ol></div></section>
+
+<section class="band two"><div class="in"><div><h2>Como foi implementado</h2><ol class="steps"><li>Preparação do ambiente no VS Code, com instalação das bibliotecas.</li><li>Integração do n8n com o MySQL.</li><li>Conexão da API do Slack ao n8n.</li><li>Envio automático de mensagens pelo SlackBot.</li></ol></div><div><h2>Tecnologias utilizadas</h2><ul class="list"><li>n8n</li><li>MySQL</li><li>VS Code</li><li>API do Slack</li><li>SlackBot</li></ul></div></div></section>
+<section class="band two" style="border-top:1px solid var(--line)"><div class="in"><div><h2>Resultados e impacto</h2><ul class="list"><li>Mensagens enviadas automaticamente ao Slack.</li><li>Banco de dados e comunicação ligados em um só fluxo.</li></ul></div><div><h2>Aprendizados</h2><ul class="list"><li>Separar consulta, fluxo e aviso facilita a manutenção.</li><li>Mensagens devem levar só o necessário, sem dados pessoais.</li></ul></div><p>Dados de clientes e parceiros omitidos.</p></div></section>
+<footer class="band" style="padding-block:28px"><div class="in">Murilo Anastácio Reis Machado. <a href="https://github.com/MuriloAnastacio">GitHub</a><br>Os cases descrevem a atuação do autor, sem dados internos, telas ou logotipos das empresas citadas.</div></footer>
+</body></html>
