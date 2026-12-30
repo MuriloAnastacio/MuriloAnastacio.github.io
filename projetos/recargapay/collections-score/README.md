@@ -21,6 +21,7 @@ Dados → Variáveis → Modelo → Priorização → Ação
 ## Tecnologias
 
 - Python
+- PySpark
 - SQL
 - Machine learning
 - KS, AUC e Gini

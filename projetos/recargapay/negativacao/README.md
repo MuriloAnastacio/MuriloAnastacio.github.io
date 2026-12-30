@@ -21,6 +21,7 @@ Bases → Pipeline → APIs → Retorno → SlackBot
 ## Tecnologias
 
 - Databricks
+- PySpark
 - Python
 - SQL
 - APIs de bureaus

@@ -21,6 +21,7 @@ Orquestrador → Ingestão → Bandeiras → Consolidação → Publicação
 ## Tecnologias
 
 - Python
+- PySpark
 - SQL
 - Agentes de IA
 - Orquestração

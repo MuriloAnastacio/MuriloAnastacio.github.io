@@ -21,6 +21,7 @@ Bases → Databricks → Análise espacial → Relatórios
 ## Tecnologias
 
 - Databricks
+- PySpark
 - Python
 - SQL
 - Análise geoespacial

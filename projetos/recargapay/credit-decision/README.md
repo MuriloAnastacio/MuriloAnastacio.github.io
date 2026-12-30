@@ -21,6 +21,7 @@ Fontes → Atributos → Modelos → Políticas → Saídas
 ## Tecnologias
 
 - Python
+- PySpark
 - SQL
 - Machine learning
 - Feature engineering

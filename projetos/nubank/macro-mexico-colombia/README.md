@@ -21,6 +21,7 @@ Fontes → Ingestão → Ajuste sazonal → Tabelas → Dashboards
 ## Tecnologias
 
 - Databricks (notebooks, Delta, AI/BI)
+- PySpark
 - Python
 - SQL
 - X-13ARIMA-SEATS

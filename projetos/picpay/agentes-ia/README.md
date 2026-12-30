@@ -22,6 +22,7 @@ Ingestão → Agentes → Validação → Consolidação → Publicação
 
 - Agentes de IA
 - Python
+- PySpark
 - Databricks
 - Orquestração
 - Dashboards HTML

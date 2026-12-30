@@ -21,6 +21,7 @@ Fontes → Databricks → Classificação → Deduplicação → Cenários
 ## Tecnologias
 
 - Databricks
+- PySpark
 - Python
 - R
 - SQL

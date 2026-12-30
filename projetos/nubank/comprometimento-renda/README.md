@@ -22,7 +22,8 @@ População → Renda → Dívida → Indicadores → Comparação
 
 - Databricks
 - Python (pandas, statsmodels, matplotlib)
-- Spark e SQL
+- PySpark
+- SQL
 - STL e X-13
 - Estatística robusta
 - Séries do SGS

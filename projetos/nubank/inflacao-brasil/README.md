@@ -21,6 +21,7 @@ Fontes → Cálculo → Validação → Carga → Consumo
 ## Tecnologias
 
 - Databricks (Jobs, Delta Lake, Unity Catalog)
+- PySpark
 - R
 - SQL
 - X-13ARIMA-SEATS

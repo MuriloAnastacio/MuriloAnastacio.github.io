@@ -21,6 +21,7 @@ Bases → Automação → SlackBot → E-mail
 ## Tecnologias
 
 - Databricks
+- PySpark
 - Automação de dados
 - SlackBot
 - E-mail

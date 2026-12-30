@@ -21,6 +21,7 @@ Slack → Agente de IA → Regras → Jira → Acompanhamento
 ## Tecnologias
 
 - IA e NLP
+- PySpark
 - Slack
 - Jira
 - Automação

@@ -21,6 +21,7 @@ Base histórica → Backtest → Bureaus e mercado → Decisão → Monitorament
 ## Tecnologias
 
 - SAS
+- Power BI
 - Análise de crédito
 - Backtesting
 - Bureaus de crédito
