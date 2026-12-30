@@ -23,3 +23,5 @@ Site: https://muriloanastacio.github.io
 - [Pipeline de inflação do Brasil](projetos/nubank/inflacao-brasil/): Pipeline em Databricks, com cálculo em R, que coleta e valida o IPCA e os núcleos de inflação a partir de dados públicos.
 - [Painel macroeconômico de México e Colômbia](projetos/nubank/macro-mexico-colombia/): Pipelines em Python e SQL e dashboards no Databricks para acompanhar PIB, atividade econômica e inflação dos dois países.
 - [Endividamento e comprometimento de renda das famílias](projetos/nubank/comprometimento-renda/): Replicação, em Python e Databricks, da metodologia do Banco Central para medir quanto da renda das famílias está comprometido com dívidas.
+- [Automação do Book Gerencial de Finanças](projetos/vivo/book-gerencial/): Migração de um processo em SAS Guide para Python, com integração ao Power BI para apresentar os resultados à Diretoria de Finanças.
+- [Eficiência da carteira de veículos no BigQuery](projetos/omni/eficiencia-carteira/): Migração de um relatório em Excel, gerado por SQL Developer, para um processo automatizado em Python e Google BigQuery.
