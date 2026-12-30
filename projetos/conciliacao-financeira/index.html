@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Conciliação financeira multifonte com agentes | Murilo Anastácio</title>
+<meta name="description" content="Um processo crítico, antes manual e espalhado em planilhas, virou um fluxo de ponta a ponta, recorrente e rastreável."><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Libre+Caslon+Text&display=swap"><link rel="stylesheet" href="../../assets/site.css"></head><body>
+<nav><div class="in"><a href="../../index.html">Murilo Anastácio</a><a href="../../index.html">Todos os projetos</a></div></nav>
+<header class="band f hero"><div class="in"><div><p class="org">PicPay</p><h1>Conciliação financeira multifonte com agentes</h1><p>Um processo crítico, antes manual e espalhado em planilhas, virou um fluxo de ponta a ponta, recorrente e rastreável.</p></div><div class="key"><b>Visão única</b>da conciliação, com status e alertas</div></div></header>
+<section class="band two"><div class="in"><div><h2>O problema de negócio</h2><p>A conciliação dependia de múltiplas fontes, conferências recorrentes e planilhas paralelas, com acompanhamento humano constante e risco de retrabalho.</p></div><div><h2>O desafio técnico</h2><p>Transformar uma rotina artesanal em um fluxo controlado e recorrente, preservando as regras de negócio de cada etapa.</p></div></div></section>
+<section class="band arch"><div class="in s"><h2>Arquitetura da solução</h2><ol><li><b>Orquestrador</b>Coordena o fluxo</li><li><b>Ingestão</b>Arquivos tratados</li><li><b>Bandeiras</b>Regras especializadas</li><li><b>Consolidação</b>Painéis HTML</li><li><b>Publicação</b>Status e alertas</li></ol></div></section>
+<style>
+#demo .in{display:grid;gap:22px}
+.note{font-size:14px;color:var(--soft)}
+.ctl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px 40px}
+.ctl label{display:grid;font-size:15px}
+.ctl b{font-weight:600;font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--teal)}
+input:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.pair{position:relative;display:grid;grid-template-columns:minmax(0,1fr) clamp(32px,14vw,200px) minmax(0,1fr)}
+.pair h3{font-size:15px;font-weight:600;margin:0 0 8px}
+.pair ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.pair li{min-height:66px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px;line-height:1.35;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 10px;align-content:center}
+.pair li span{color:var(--soft);font-size:13px}
+.pair li b{font-weight:600;font-variant-numeric:tabular-nums;grid-column:2;grid-row:1/3;align-self:center;white-space:nowrap}
+.pair li.x b,.pair li.x i{color:var(--bad)}
+.pair i{font-style:normal}
+#wires{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.sum{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px 48px;align-items:start}
+#n{font:400 clamp(44px,7vw,76px)/1 "Libre Caslon Text",Georgia,serif;color:var(--teal);display:block}
+#ex{margin:0;padding:0;list-style:none}
+#ex li{padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+#ex b{font-weight:600;color:var(--bad)}
+@media(max-width:640px){.pair li{display:block;min-height:92px;font-size:13px}.pair li b,.pair li span{display:block}.sum{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="demo" class="band" style="border-top:1px solid var(--line)"><div class="in">
+<h2>Veja a conciliação acontecer</h2>
+<p>Cada linha liga um lançamento do banco ao registro interno. Ajuste as regras e acompanhe o que casa e o que vira exceção.</p>
+<div class="ctl">
+<label for="tol"><span>Diferença de valor aceita: <b id="tolv"></b></span><input id="tol" type="range" min="0" max="200" step="1" value="1"></label>
+<label for="day"><span>Diferença de data aceita: <b id="dayv"></b></span><input id="day" type="range" min="0" max="5" step="1" value="2"></label>
+</div>
+<div class="pair" id="pair">
+<div><h3>Extrato bancário</h3><ul id="bank"></ul></div><div></div><div><h3>Sistema interno</h3><ul id="erp"></ul></div>
+<svg id="wires" aria-hidden="true"></svg>
+</div>
+<div class="sum">
+<div aria-live="polite"><span id="n"></span>lançamentos do extrato conciliados</div>
+<div><b>Para revisão humana</b><ul id="ex"></ul></div>
+</div>
+<p class="note">Demonstração ilustrativa com dados fictícios e regras simplificadas. Mostra o conceito de conciliação e não reproduz telas, regras ou dados do projeto real.</p>
+</div></section>
+<section class="band two"><div class="in"><div><h2>Como foi implementado</h2><ol class="steps"><li>Recepção e tratamento de arquivos de múltiplas origens.</li><li>Aplicação de regras especializadas e validações.</li><li>Consolidação das informações em painéis HTML.</li><li>Execução recorrente em janela controlada, com checkpoints.</li><li>Alertas operacionais e publicação do status final.</li></ol></div><div><h2>Tecnologias utilizadas</h2><ul class="list"><li>Python</li><li>SQL</li><li>Agentes de IA</li><li>Orquestração</li><li>ETL/ELT</li><li>Dashboards HTML</li></ul></div></div></section>
+<section class="band two" style="border-top:1px solid var(--line)"><div class="in"><div><h2>Resultados e impacto</h2><ul class="list"><li>Menos execução manual e retrabalho.</li><li>Rastreabilidade do fluxo de ponta a ponta.</li><li>Previsibilidade na rotina diária.</li><li>Tempo do time direcionado a análise, exceção e decisão.</li></ul></div><div><h2>Aprendizados</h2><ul class="list"><li>Checkpoints e alertas transformam inconsistência em sinal de ação.</li><li>Automatizar sem perder a regra de negócio depende de etapas bem separadas.</li></ul></div></div></section>
+<footer class="band" style="padding-block:28px"><div class="in">Murilo Anastácio Reis Machado. <a href="https://github.com/MuriloAnastacio">GitHub</a><br>Os cases descrevem a atuação do autor, sem dados internos, telas ou logotipos das empresas citadas.</div></footer>
+<script>
+{
+const B=[[3,'PIX recebido, Loja Aurora',12500],[4,'TED, Distribuidora Norte',8750],[5,'Cartões, lote 318',15047.6],[6,'Boleto, Mercado Sul',2300],[6,'Tarifa bancária',-45],[7,'Fornecedor Papel & Cia',-3180],[10,'PIX recebido, Studio Lume',990]];
+const E=[[3,'Loja Aurora',12500],[3,'Distribuidora Norte',8750],[5,'Vendas em cartão, lote 318',15200],[6,'Mercado Sul',2300],[4,'Papel & Cia',-3180],[10,'Studio Lume',989.5],[10,'Cliente Vértice',4120]];
+const $=i=>document.getElementById(i),esc=s=>s.replace(/&/g,'&amp;');
+const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const dias=n=>n+(n===1?' dia':' dias');
+let pairs=[];
+const near=(r,list)=>list.map(e=>({v:Math.abs(e[2]-r[2]),d:Math.abs(e[0]-r[0]),e})).filter(o=>o.v<=200&&Math.sign(o.e[2])===Math.sign(r[2])).sort((a,b)=>a.v-b.v)[0];
+function row(r,ok){return `<li class="${ok?'':'x'}"><i>${esc(r[1])}</i><span>${String(r[0]).padStart(2,'0')}/11</span><b>${brl(r[2])}</b></li>`}
+function wires(){
+  const s=$('wires'),o=s.getBoundingClientRect(),l=$('bank').children,r=$('erp').children;
+  s.innerHTML=pairs.map(([i,j])=>{const a=l[i].getBoundingClientRect(),b=r[j].getBoundingClientRect(),x=a.right-o.left+6,X=b.left-o.left-6,y=a.top+a.height/2-o.top,Y=b.top+b.height/2-o.top,m=(x+X)/2;
+    return `<path d="M${x} ${y}C${m} ${y} ${m} ${Y} ${X} ${Y}" fill="none" stroke="var(--teal)" stroke-width="2.5"/><circle cx="${x}" cy="${y}" r="4" fill="var(--teal)"/><circle cx="${X}" cy="${Y}" r="4" fill="var(--teal)"/>`}).join('');
+}
+function run(){
+  const t=+$('tol').value,d=+$('day').value,used=new Set();pairs=[];
+  B.forEach((b,i)=>{let best=-1,score=1e9;E.forEach((e,j)=>{const v=Math.abs(e[2]-b[2]),k=Math.abs(e[0]-b[0]);if(!used.has(j)&&v<=t+1e-6&&k<=d&&v+k<score){score=v+k;best=j}});if(best>=0){used.add(best);pairs.push([i,best])}});
+  const done=new Set(pairs.map(p=>p[0]));
+  $('tolv').textContent=brl(t);$('dayv').textContent=dias(d);
+  $('bank').innerHTML=B.map((r,i)=>row(r,done.has(i))).join('');
+  $('erp').innerHTML=E.map((r,j)=>row(r,used.has(j))).join('');
+  $('n').textContent=pairs.length+' de '+B.length;
+  const out=[];
+  B.forEach((b,i)=>{if(done.has(i))return;const n=near(b,E),w=[];if(n){if(n.v>t+1e-6)w.push('diferença de '+brl(n.v));if(n.d>d)w.push(dias(n.d)+' entre as datas')}out.push([b[1],w.length?w.join(' e '):'sem registro no sistema interno'])});
+  E.forEach((e,j)=>{if(!used.has(j)&&!near(e,B))out.push([e[1],'sem lançamento no extrato'])});
+  $('ex').innerHTML=out.map(o=>`<li><b>${esc(o[0])}</b>: ${o[1]}</li>`).join('');
+  wires();
+}
+for(const i of ['tol','day'])$(i).addEventListener('input',run);
+const hot=window.claude?.hot;
+hot?.snapshot?.(()=>({t:$('tol').value,d:$('day').value}));
+hot?.ready?.(s=>{if(s?.t!=null){$('tol').value=s.t;$('day').value=s.d;run()}});
+run();
+const ro=new ResizeObserver(wires);ro.observe($('pair'));
+document.fonts?.ready.then(wires);
+}
+</script></body></html>
