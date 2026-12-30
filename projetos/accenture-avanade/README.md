@@ -2,6 +2,8 @@
 
 Portal dinâmico para acompanhar réguas de inadimplência de uma grande operadora de telecomunicações.
 
+
+
 **Contexto:** Accenture e Avanade
 
 ## Problema de negócio

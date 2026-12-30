@@ -2,6 +2,8 @@
 
 Geração e distribuição automáticas de uma rotina de cobrança antes feita à mão.
 
+
+
 **Contexto:** PicPay
 
 ## Problema de negócio

@@ -2,6 +2,8 @@
 
 Motor analítico que combina dados, modelos e políticas para apoiar decisões de crédito.
 
+
+
 **Contexto:** RecargaPay
 
 ## Problema de negócio

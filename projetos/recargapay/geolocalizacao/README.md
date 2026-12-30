@@ -2,6 +2,8 @@
 
 Análise geoespacial para entender diferenças regionais e apoiar a calibragem da política de crédito.
 
+
+
 **Contexto:** RecargaPay
 
 ## Problema de negócio

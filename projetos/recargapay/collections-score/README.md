@@ -2,6 +2,8 @@
 
 Modelo preditivo que orienta quem acionar, por qual canal e com qual estratégia de cobrança.
 
+
+
 **Contexto:** RecargaPay
 
 ## Problema de negócio

@@ -2,6 +2,8 @@
 
 Um processo crítico, antes manual e espalhado em planilhas, virou um fluxo de ponta a ponta, recorrente e rastreável.
 
+
+
 **Contexto:** PicPay
 
 ## Problema de negócio

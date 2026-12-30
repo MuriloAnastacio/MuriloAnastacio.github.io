@@ -2,6 +2,8 @@
 
 Agentes especializados que consolidam custos e dão visibilidade a toda a operação.
 
+
+
 **Contexto:** PicPay
 
 ## Problema de negócio

@@ -2,6 +2,8 @@
 
 Assistente de IA que interpreta solicitações, classifica incidentes e integra Slack e Jira.
 
+
+
 **Contexto:** PicPay
 
 ## Problema de negócio

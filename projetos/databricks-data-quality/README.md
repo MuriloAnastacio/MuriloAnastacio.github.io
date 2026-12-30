@@ -2,6 +2,8 @@
 
 Monitoramento e governança automatizados da qualidade dos dados.
 
+
+
 **Contexto:** Projeto em Databricks
 
 ## Problema de negócio

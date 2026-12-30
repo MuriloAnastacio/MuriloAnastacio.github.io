@@ -2,6 +2,8 @@
 
 Revisão de restrições históricas de crédito para retomar, com responsabilidade, o relacionamento com bons clientes.
 
+
+
 **Contexto:** Santander
 
 ## Problema de negócio

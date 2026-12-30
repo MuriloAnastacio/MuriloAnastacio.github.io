@@ -2,6 +2,8 @@
 
 Pipeline que prepara, envia e acompanha registros nos bureaus de crédito, sem planilhas.
 
+
+
 **Contexto:** RecargaPay
 
 ## Problema de negócio
